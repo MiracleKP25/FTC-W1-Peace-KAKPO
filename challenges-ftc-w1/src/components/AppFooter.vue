@@ -1,82 +1,59 @@
 <template>
-  <footer style="background: #0B0121;" class="border-t border-slate-800 pt-16 pb-8">
+  <footer style="background: #0B0121;" class="pt-16 pb-8">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
-        <!-- Company -->
+
+        <!-- Contact -->
         <div>
-          <div class="flex items-center space-x-2 mb-4">
-            <img src="../assets/NavbarBrand.jpg" alt="Futuristic" class="w-8 h-8 rounded-lg" />
-            
-          </div>
-          <p class="text-slate-400 mb-4">
-            Modern analytics for the modern world. Build powerful dashboards and make data-driven decisions.
+          <h3 class="text-white font-semibold mb-4 font-montserrat">Contact</h3>
+          <ul class="space-y-3 text-slate-400 text-sm">
+            <li>Work inquires: <a href="mailto:work@vaultflow.com" class="hover:text-white">work@vaultflow.com</a></li>
+            <li>PR and speaking: <a href="mailto:press@vaultflow.com" class="hover:text-white">press@vaultflow.com</a></li>
+            <li>New business: <a href="mailto:newbusiness@vaultflow.com" class="hover:text-white">newbusiness@vaultflow.com</a></li>
+          </ul>
+        </div>
+
+        <!-- Careers -->
+        <div>
+          <h3 class="text-white font-semibold mb-4">Careers</h3>
+          <p class="text-slate-400 text-sm">
+            <a href="mailto:careers@vaultflow.com" class="hover:text-white">careers@vaultflow.com</a>
           </p>
-          <div class="flex space-x-4">
-            <a href="#" class="text-slate-400 hover:text-white transition-colors">
-              <Twitter class="w-5 h-5" />
-            </a>
-            <a href="#" class="text-slate-400 hover:text-white transition-colors">
-              <Github class="w-5 h-5" />
-            </a>
-            <a href="#" class="text-slate-400 hover:text-white transition-colors">
-              <Linkedin class="w-5 h-5" />
-            </a>
-            <a href="#" class="text-slate-400 hover:text-white transition-colors">
-              <Mail class="w-5 h-5" />
-            </a>
-          </div>
         </div>
 
-        <!-- Product -->
+        <!-- Address -->
         <div>
-          <h3 class="text-white font-semibold mb-4">Product</h3>
-          <ul class="space-y-3">
-            <li><a href="#" class="text-slate-400 hover:text-white transition-colors text-sm">Analytics</a></li>
-            <li><a href="#" class="text-slate-400 hover:text-white transition-colors text-sm">Dashboard</a></li>
-            <li><a href="#" class="text-slate-400 hover:text-white transition-colors text-sm">Insights</a></li>
-            <li><a href="#" class="text-slate-400 hover:text-white transition-colors text-sm">Reports</a></li>
-            <li><a href="#" class="text-slate-400 hover:text-white transition-colors text-sm">API</a></li>
-          </ul>
+          <h3 class="text-white font-semibold mb-4">Address</h3>
+          <p class="text-slate-400 text-sm">
+            398 11th Street, Floor 2 <br />
+            San Francisco, CA 94103
+          </p>
         </div>
 
-        <!-- Company -->
+        <!-- Social -->
         <div>
-          <h3 class="text-white font-semibold mb-4">Company</h3>
-          <ul class="space-y-3">
-            <li><a href="#" class="text-slate-400 hover:text-white transition-colors text-sm">About</a></li>
-            <li><a href="#" class="text-slate-400 hover:text-white transition-colors text-sm">Careers</a></li>
-            <li><a href="#" class="text-slate-400 hover:text-white transition-colors text-sm">Press</a></li>
-            <li><a href="#" class="text-slate-400 hover:text-white transition-colors text-sm">Partners</a></li>
-            <li><a href="#" class="text-slate-400 hover:text-white transition-colors text-sm">Contact</a></li>
-          </ul>
-        </div>
-
-        <!-- Support -->
-        <div>
-          <h3 class="text-white font-semibold mb-4">Support</h3>
-          <ul class="space-y-3">
-            <li><a href="#" class="text-slate-400 hover:text-white transition-colors text-sm">Help Center</a></li>
-            <li><a href="#" class="text-slate-400 hover:text-white transition-colors text-sm">Documentation</a></li>
-            <li><a href="#" class="text-slate-400 hover:text-white transition-colors text-sm">Tutorials</a></li>
-            <li><a href="#" class="text-slate-400 hover:text-white transition-colors text-sm">Community</a></li>
-            <li><a href="#" class="text-slate-400 hover:text-white transition-colors text-sm">Status</a></li>
+          <h3 class="text-white font-semibold mb-4">Social</h3>
+          <ul class="space-y-2 text-slate-400 text-sm">
+            <li><a href="#" class="hover:text-white">Twitter</a></li>
+            <li><a href="#" class="hover:text-white">Instagram</a></li>
+            <li><a href="#" class="hover:text-white">Tik Tok</a></li>
           </ul>
         </div>
       </div>
 
-      <div class="border-t border-slate-800 pt-8 flex flex-col md:flex-row items-center justify-between">
+      <!-- Bottom -->
+      <div class=" pt-8 flex flex-col md:flex-row items-center justify-between">
         <p class="text-slate-400 text-sm mb-4 md:mb-0">
-          © 2024 Futuristic Analytics. All rights reserved.
+          © 2023 Vaultflow. All Rights Reserved.
         </p>
-        <div class="flex space-x-6 text-sm">
-          <a href="#" class="text-slate-400 hover:text-white transition-colors">Privacy Policy</a>
-          <a href="#" class="text-slate-400 hover:text-white transition-colors">Terms of Service</a>
-          <a href="#" class="text-slate-400 hover:text-white transition-colors">Cookies</a>
+        <div class="flex items-center space-x-2">
+          <img src="../assets/images/NavbarBrand.png" alt="Vaultflow logo" class="h-5" />
         </div>
       </div>
     </div>
   </footer>
 </template>
+
 
 <script setup lang="ts">
 import { Twitter, Github, Linkedin, Mail } from 'lucide-vue-next'

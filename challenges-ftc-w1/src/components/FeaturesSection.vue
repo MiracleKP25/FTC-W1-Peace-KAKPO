@@ -1,18 +1,27 @@
 <template>
-  <section class="bg-[#0B0121] py-20">
+  <section class="bg-[#0B0121] py-5">
     <div class="max-w-7xl mx-auto px-4 my-16 sm:px-6 lg:px-8 " >
-      <div class="text-center my-16 w-[430px] mx-auto border-red-500 border ">
-        <h2 class="text-3xl md:text-5xl font-bold text-white mb-4 font-montserrat text-[48px] leading-[120%] tracking-[-0.32px] text-center">
-          Features that work for your future
-        </h2>
-        <p class="text-lg text-slate-300  max-w-2xl mx-auto">
-          Check out our amazing features and experience the power of Vaultflow for yourself.
-        </p>
-      </div>
+     <div class="text-center mx-auto mb-12
+            w-full max-w-[430px]
+            bg-[url('../assets/images/20b555281e6f173dfc77b0420f8989cffb928746.png')]
+            bg-cover bg-center px-4 sm:px-6 py-8 sm:py-12">
+
+  <h2 class="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-white mb-4 font-montserrat
+             leading-snug sm:leading-tight md:leading-tight lg:leading-tight
+             tracking-[-0.32px]">
+    Features that work for your future
+  </h2>
+
+  <p class="text-sm sm:text-base md:text-lg text-slate-300 max-w-xl mx-auto">
+    Check out our amazing features and experience the power of Vaultflow for yourself.
+  </p>
+
+</div>
+
 
       <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-16">
         <!-- Analytics Dashboard -->
-        <div class="[bg-[#0B0121] shadow-[0px_0.5px_0px_0px_#FFFFFF80_inset,0px_-2px_40px_0px_#BB9BFF26,0px_-2px_10px_0px_#E9DFFF4D] backdrop-blur-sm border border-slate-700 rounded-2xl p-15">
+        <div class="bg-[#0B0121] shadow-[0px_0.5px_0px_0px_#FFFFFF80_inset,0px_-2px_40px_0px_#BB9BFF26,0px_-2px_10px_0px_#E9DFFF4D] backdrop-blur-sm border border-slate-700 rounded-2xl p-15">
           <div class="mb-6">
             <div class="w-12 h-12 bg-gradient-to-r from-purple-500 to-pink-500 rounded-xl flex items-center justify-center mb-4">
              <img src="../assets/images/ead09d5c345680088f5e8b54d962f12a02e5ead7.png" alt="">
@@ -67,7 +76,7 @@
               </li>
             </ul>
           </div>
-          
+
           <div class="bg-slate-900/50 rounded-xl p-6 border border-emerald-500/20">
             <img src="../assets/images/7a3d4155410171e1739582d217da5c91269ad6c3.png" alt="">
           </div>
@@ -75,24 +84,22 @@
       </div>
 
       <!-- Final CTA Section -->
-      <div class="w-[1200px] h-[440px] opacity-100 rounded-[20px] p-[60px] bg-[#0B0121]"
-    style="
-      background: linear-gradient(180deg, rgba(255,255,255,0.05) 0%, rgba(255,255,255,0) 100%);
-      box-shadow: 
-        0px 0.5px 0px 0px #FFFFFF80 inset, 
-        0px -2px 40px 0px #BB9BFF26, 
-        0px -2px 10px 0px #E9DFFF4D;
-    ">
-        <h3 class="w-[768px] text-[#ECECEC] mx-auto h-[116px] my-5 opacity-100 font-montserrat font-bold text-[48px] leading-[120%] tracking-[0%] text-center">
-           Our powerful analytics provides invaluable insights.
-        </h3>
-        <p class="text-[#ECECEC] mx-auto w-[768px] h-[108px]  my-5 opacity-100 font-montserrat font-normal text-[18px] leading-[150%] tracking-[0%] text-center">
-          Unlock the power of data with our cutting-edge analytics product. Get instant insights with our user-friendly Analytics Dashboard, and take advantage of our innovative digital credit tokens to reward your customers and incentivize engagement. 
-        </p>
-        <button class=" text-[#ECECEC] mx-auto px-5 py-2 font-normal border-1 border-[#ECECEC] text-base rounded-[50px]  flex items-center space-x-2">
-          Download the app
-        </button>
-      </div>
+     <div class="bg-[#0B0121] max-lg: backdrop-blur-sm rounded-2xl p-6 sm:p-8 md:p-12 text-center shadow-lg max-w-4xl mx-auto" style="box-shadow: 0px 0.5px 0px 0px #FFFFFF80 inset, 0px -2px 40px 0px #BB9BFF26, 0px -2px 10px 0px #E9DFFF4D;">
+
+  <h3 class="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-white mb-4 leading-tight">
+    Our powerful analytics provides invaluable insights.
+  </h3>
+
+  <p class="text-slate-300 text-sm sm:text-base md:text-lg lg:text-xl mb-6 max-w-3xl mx-auto px-2 sm:px-4">
+    Unlock the power of data with our cutting-edge analytics product. Get instant insights with our user-friendly Analytics Dashboard, and take advantage of our innovative digital credit tokens to reward your customers and incentivize engagement.
+  </p>
+
+  <button class="text-white border border-white px-5 py-2 sm:px-6 sm:py-3 rounded-full hover:bg-white hover:text-black transition">
+    Download the app
+  </button>
+
+</div>
+
     </div>
   </section>
 </template>

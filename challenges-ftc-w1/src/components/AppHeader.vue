@@ -38,21 +38,21 @@
       </div>
 
       <!-- Mobile Navigation -->
-      <div v-if="mobileMenuOpen" class="md:hidden py-4 border-t border-slate-800">
-        <nav class="flex flex-col space-y-4">
+      <div v-if="mobileMenuOpen" class="md:hidden py-4 border-t border-slate-800 h-[750px] flex flex-col">
+        <nav class="flex flex-col flex-1 space-y-4">
           <a href="#" class="text-slate-300 hover:text-white transition-colors">Features</a>
           <a href="#" class="text-slate-300 hover:text-white transition-colors">Pricing</a>
           <a href="#" class="text-slate-300 hover:text-white transition-colors">About</a>
-          <a href="#" class="text-slate-300 hover:text-white transition-colors">Contact</a>
-          <div class="pt-4 border-t border-slate-800 flex flex-col space-y-3">
-            <button class="text-left text-slate-300 hover:text-white transition-colors">Log in</button>
-            <button class="bg-gradient-to-r from-purple-500 to-pink-500 text-white px-4 py-2 rounded-lg hover:from-purple-600 hover:to-pink-600 transition-all flex items-center space-x-2 w-fit">
-              <span>Get started</span>
-              <ArrowRight class="w-4 h-4" />
+
+          <!-- Bouton en bas -->
+          <div class="mt-auto flex flex-col space-y-3  pt-4">
+            <button class="text-[#ECECEC] px-5 py-2 text-center font-normal border border-[#ECECEC] text-base rounded-[50px] hover:from-purple-600 transition-all">
+              Talk to an expert
             </button>
           </div>
         </nav>
       </div>
+
     </div>
   </header>
 </template>
